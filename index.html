@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-contexto="foco">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Simples</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <main class="app">
+     <header class="app__header">
+        <img src="despertador.png" alt="Logo" class="logo"/>
+        <h1>Timer Pomodoro</h1>
+     </header>
+
+     <section class="app__card">
+        <div class="app__tabs">
+
+            <button class="app__card-button
+            app__card-button--foco active" data-contexto="foco">Foco
+            </button>
+             <!-- o active é para escolher o padrão, manter button escolhido e data-contexto acima do head o mesmo. -->
+
+            <button class="app__card-button
+            app__card-button--curto" data-contexto="descanso-curto">Descanso Curto 
+            </button>
+
+            <button class="app__card-button
+            app__card-button--longo" data-contexto="descanso-longo">Descanso Longo
+            </button>
+
+        </div>
+         <!--id é unico, class pode reaproveitar -->
+        <div id="timer" class="timer"> 25:00</div>
+
+        <div class="controls">
+            <button id="start-pause" class="primary">
+                <img id="start-pause-icon" src="jogar.png"
+                alt="Começar/Pau  sar"/>
+                <span>
+                Começar
+                </span>
+            </button>
+
+          <button id="reset" class="ghost">
+          <img src="vire-a-direita.png" alt="Reiniciar" />
+          <span>Reiniciar</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
